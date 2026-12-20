@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "count": 13,
   "signals": [
     {
       "id": 4366,
-      "number": "014",
+      "number": "013",
       "detected": "2026-12-20",
       "source": "Progressive International (de Rooted in Agroecology and Food Sovereignty)",
       "category": "margen",
@@ -12,13 +12,13 @@
       "url": "https://progressive.international/wire/2026-08-04-under-the-mango-tree-youth-solidarity-and-the-seeds-of-peasant-agroecology-in-kenya/",
       "note": "Youth of the Kenyan Peasants League in Mariwa, western Kenya, go from homestead to homestead doing farm tasks, needy homes first. Solidarity as farm work.",
       "published": "2026-08-04 00:00:00",
-      "entry_url": "https://www.nicolasbronzina.com/signals/#s014",
+      "entry_url": "https://www.nicolasbronzina.com/signals/#s013",
       "origin": "agente",
       "corrected": null
     },
     {
       "id": 4365,
-      "number": "013",
+      "number": "012",
       "detected": "2026-12-20",
       "source": "Mongabay",
       "category": "margen",
@@ -26,13 +26,13 @@
       "url": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/",
       "note": "Kichwa farmers of the Wiñak Association in Napo, Ecuador, provide their children with a plot to cultivate from scratch. The next generation, started from scratch.",
       "published": "2026-12-10 00:00:00",
-      "entry_url": "https://www.nicolasbronzina.com/signals/#s013",
+      "entry_url": "https://www.nicolasbronzina.com/signals/#s012",
       "origin": "agente",
       "corrected": null
     },
     {
       "id": 1525,
-      "number": "012",
+      "number": "011",
       "detected": "2026-12-19",
       "source": "El Salto",
       "category": "margen",
@@ -40,13 +40,13 @@
       "url": "https://www.elsaltodiario.com/madrid/un-nuevo-bloque-lucha-madrid-denuncia-un-fondo-buitre-no-respetar-prorrogas-del-alquiler",
       "note": "Tenants of Valverde 42 in Malasaña, Madrid, protest at the offices of the fund that refuses their two-year lease extensions. A right written into law, enforced building by building.",
       "published": "2026-12-19 10:00:00",
-      "entry_url": "https://www.nicolasbronzina.com/signals/old/#s012",
+      "entry_url": "https://www.nicolasbronzina.com/signals/old/#s011",
       "origin": "agente",
       "corrected": null
     },
     {
       "id": 1524,
-      "number": "011",
+      "number": "010",
       "detected": "2026-12-19",
       "source": "Ara",
       "category": "margen",
@@ -54,7 +54,7 @@
       "url": "https://es.ara.cat/criaturas/ojala-casas-fueran-lugar-vecinos-son-familia_130_5915568.html",
       "note": "A weekly rota on a door at Cal Paler, a new housing cooperative in Cardedeu, Catalonia, shows who takes the children to school. Childcare shared among neighbours.",
       "published": "2026-12-19 10:00:00",
-      "entry_url": "https://www.nicolasbronzina.com/signals/old/#s011",
+      "entry_url": "https://www.nicolasbronzina.com/signals/old/#s010",
       "origin": "agente",
       "corrected": "2026-12-20"
     },
