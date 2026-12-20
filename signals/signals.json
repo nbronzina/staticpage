@@ -1,8 +1,49 @@
 {
-  "updated": "2026-11-26",
-  "count": 8,
+  "updated": "2026-12-20",
+  "count": 12,
   "signals": [
     {
+      "number": "012",
+      "detected": "2026-12-19",
+      "source": "El Salto",
+      "category": "margen",
+      "title": "Un nuevo bloque en lucha en Madrid denuncia a un fondo buitre por no respetar las prórrogas del alquiler",
+      "url": "https://www.elsaltodiario.com/madrid/un-nuevo-bloque-lucha-madrid-denuncia-un-fondo-buitre-no-respetar-prorrogas-del-alquiler",
+      "note": "Tenants of Valverde 42 in Malasaña, Madrid, protest at the offices of the fund that refuses their two-year lease extensions. A right written into law, enforced building by building.",
+      "published": "2026-12-19 10:00:00"
+    },
+    {
+      "number": "011",
+      "detected": "2026-12-19",
+      "source": "Ara",
+      "category": "margen",
+      "title": "\"Ojalá todas las casas fueran así!\": un lugar para vivir en él toda la vida donde los vecinos son la familia",
+      "url": "https://es.ara.cat/criaturas/ojala-casas-fueran-lugar-vecinos-son-familia_130_5915568.html",
+      "note": "Children in a new cooperative housing block in Cardedeu, Catalonia, keep their own weekly rota for the walk to school. Childcare spread across neighbors, with the kids writing part of it.",
+      "published": "2026-12-19 10:00:00"
+    },
+    {
+      "number": "010",
+      "detected": "2026-12-19",
+      "source": "El Nuevo Día",
+      "category": "margen",
+      "title": "El cacao tolimense ya no solo se siembra: se cata, se transforma y se hereda",
+      "url": "https://www.elnuevodia.com.co/opinion/editorial/el-cacao-tolimense-ya-no-solo-se-siembra-se-cata-se-transforma-y-se-hereda-541616",
+      "note": "Tolima, Colombia, seats its first youth panel of cacao tasters at the department's quality contest. Growers' children grade the harvest before they inherit it.",
+      "published": "2026-12-19 10:00:00"
+    },
+    {
+      "number": "009",
+      "detected": "2026-12-19",
+      "source": "Tarifa Justa",
+      "category": "margen",
+      "title": "Tarifa Justa | Choferes organizados: herramientas, derechos y nuestra propia app cooperativa",
+      "url": "https://tarifajusta.com.mx/",
+      "note": "App drivers in Mexico City set up a cooperative that will open with WhatsApp dispatch before it has an app. The rules get voted first; the software comes last.",
+      "published": "2026-12-19 10:00:00"
+    },
+    {
+      "number": "008",
       "detected": "2026-11-26",
       "source": "Embedded",
       "category": "margen",
@@ -12,6 +53,7 @@
       "published": "2026-11-25 09:00:00"
     },
     {
+      "number": "007",
       "detected": "2026-11-26",
       "source": "Revista Crisis",
       "category": "margen",
@@ -21,6 +63,7 @@
       "published": "2026-11-14 06:33:47"
     },
     {
+      "number": "006",
       "detected": "2026-11-26",
       "source": "Tierra Viva",
       "category": "margen",
@@ -30,6 +73,7 @@
       "published": "2026-11-19 17:23:47"
     },
     {
+      "number": "005",
       "detected": "2026-11-26",
       "source": "El Grito del Sur",
       "category": "margen",
@@ -39,6 +83,7 @@
       "published": "2026-11-20 13:38:08"
     },
     {
+      "number": "004",
       "detected": "2026-11-26",
       "source": "lavaca",
       "category": "margen",
@@ -48,6 +93,7 @@
       "published": "2026-11-18 23:04:01"
     },
     {
+      "number": "003",
       "detected": "2026-11-26",
       "source": "Embedded",
       "category": "margen",
@@ -57,6 +103,7 @@
       "published": "2026-11-11 09:00:00"
     },
     {
+      "number": "002",
       "detected": "2026-11-26",
       "source": "Mongabay Latam",
       "category": "margen",
@@ -66,6 +113,7 @@
       "published": "2026-11-21 14:34:41"
     },
     {
+      "number": "001",
       "detected": "2026-11-26",
       "source": "Tierra Viva",
       "category": "margen",
