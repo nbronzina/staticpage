@@ -17,7 +17,7 @@ main{max-width:928px;margin:0 auto;padding:56px 24px 80px}
 
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;margin:0;font:500 12px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase}
 .tabs{display:flex;gap:0;border:2px solid var(--ink)}
-.tabs a{display:block;padding:6px 12px;text-decoration:none}
+.tabs a{display:flex;align-items:center;min-height:44px;padding:6px 12px;text-decoration:none}
 .tabs a[aria-current]{background:var(--ink);color:var(--paper)}
 .tabs a:hover{text-decoration:underline;text-decoration-thickness:2px}
 h1{margin:26px 0 0;font-weight:800;font-size:clamp(64px,13.5vw,108px);line-height:.86;font-stretch:75%;letter-spacing:-.015em}
@@ -25,11 +25,14 @@ h1{margin:26px 0 0;font-weight:800;font-size:clamp(64px,13.5vw,108px);line-heigh
 
 .signal{display:flex;gap:28px;padding:28px 0;border-top:2px solid var(--ink)}
 .signal:last-child{border-bottom:2px solid var(--ink)}
+#latest .signal:first-child{border-top-width:6px}
 .no{flex:0 0 108px;margin:0;font-weight:800;font-size:64px;line-height:.9;font-stretch:75%;letter-spacing:-.01em}
 .body{flex:1;min-width:0}
 .meta{margin:0 0 8px;font:500 12px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase}
 .note{margin:0 0 12px;font-weight:600;font-size:26px;line-height:1.22;font-stretch:88%}
 .link{margin:0;font:400 13px/1.6 var(--mono)}
+.link a{display:inline-block;padding:12px 0;margin:-12px 0}
+.meta time,.meta .fix{white-space:nowrap}
 
 #old{margin-top:0;padding-top:22px;border-top:6px solid var(--ink)}
 h2{margin:0 0 18px;font-weight:800;font-size:44px;line-height:.95;font-stretch:75%}
@@ -40,13 +43,14 @@ h2 + h3{margin-top:0}
 .past summary{display:flex;gap:18px;align-items:baseline;padding:13px 0;cursor:pointer;list-style:none}
 .past summary::-webkit-details-marker{display:none}
 .past .n{flex:0 0 40px;font:400 13px/1.6 var(--mono)}
-.past .src{flex:0 0 150px;font:400 13px/1.6 var(--mono)}
+.past .src{flex:0 0 150px;font:500 12px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase}
 .past .what{flex:1;min-width:0;font-weight:500;font-size:16px;line-height:1.4}
 .past summary::after{content:"+";flex:0 0 auto;font:400 13px/1.6 var(--mono)}
 .past[open] summary::after{content:"\2212"}
 .past .more{margin:0;padding:0 0 18px 226px}
 .past .more p{margin:0 0 8px;font-weight:500;font-size:16px;line-height:1.4}
 .past .more p.link{font:400 13px/1.6 var(--mono)}
+.past .more p.meta{font:500 12px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase}
 
 footer{margin-top:40px;font:400 13px/1.6 var(--mono)}
 
