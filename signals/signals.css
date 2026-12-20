@@ -21,7 +21,7 @@ main{max-width:928px;margin:0 auto;padding:56px 24px 80px}
 .tabs a[aria-current]{background:var(--ink);color:var(--paper)}
 .tabs a:hover{text-decoration:underline;text-decoration-thickness:2px}
 h1{margin:26px 0 0;font-weight:800;font-size:clamp(64px,13.5vw,108px);line-height:.86;font-stretch:75%;letter-spacing:-.015em}
-.lede{margin:22px 0 34px;max-width:520px;font-weight:500;font-size:20px;line-height:1.35}
+.lede{margin:22px 0 34px;max-width:520px;font-weight:500;font-size:20px;line-height:1.35;text-wrap:balance}
 
 .signal{display:flex;gap:28px;padding:28px 0;border-top:2px solid var(--ink)}
 .signal:last-child{border-bottom:2px solid var(--ink)}
@@ -29,31 +29,46 @@ h1{margin:26px 0 0;font-weight:800;font-size:clamp(64px,13.5vw,108px);line-heigh
 .no{flex:0 0 108px;margin:0;font-weight:800;font-size:64px;line-height:.9;font-stretch:75%;letter-spacing:-.01em}
 .body{flex:1;min-width:0}
 .meta{margin:0 0 8px;font:500 12px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase}
-.note{margin:0 0 12px;font-weight:600;font-size:26px;line-height:1.22;font-stretch:88%}
+.note{margin:0 0 12px;font-weight:600;font-size:26px;line-height:1.22;font-stretch:88%;text-wrap:pretty}
+.note .lectura{display:block}
+.nw{white-space:nowrap}
 .link{margin:0;font:400 13px/1.6 var(--mono)}
 .link a{display:inline-block;padding:12px 0;margin:-12px 0}
 .meta time,.meta .fix{white-space:nowrap}
 
 #old{margin-top:0;padding-top:22px;border-top:6px solid var(--ink)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 h2{margin:0 0 18px;font-weight:800;font-size:44px;line-height:.95;font-stretch:75%}
 h3{margin:26px 0 12px;font:500 12px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase}
 h2 + h3{margin-top:0}
+#old > h3:first-of-type{margin-top:0}
 .past{border-top:2px solid var(--ink)}
 .past:last-of-type{border-bottom:2px solid var(--ink)}
 .past summary{display:flex;gap:18px;align-items:baseline;padding:13px 0;cursor:pointer;list-style:none}
 .past summary::-webkit-details-marker{display:none}
 .past .n{flex:0 0 40px;font:400 13px/1.6 var(--mono)}
 .past .src{flex:0 0 150px;font:500 12px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase}
-.past .what{flex:1;min-width:0;font-weight:500;font-size:16px;line-height:1.4}
+.past .what{flex:1;min-width:0;font-weight:500;font-size:16px;line-height:1.4;text-wrap:balance}
 .past summary::after{content:"+";flex:0 0 auto;font:400 13px/1.6 var(--mono)}
 .past[open] summary::after{content:"\2212"}
+.past[open] summary{padding-bottom:2px}
 .past .more{margin:0;padding:0 0 18px 226px}
-.past .more p{margin:0 0 8px;font-weight:500;font-size:16px;line-height:1.4}
+.past .more p{margin:0 0 8px;font-weight:500;font-size:16px;line-height:1.4;text-wrap:pretty}
 .past .more p.link{font:400 13px/1.6 var(--mono)}
 .past .more p.meta{font:500 12px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase}
 
+#method{padding-top:22px;border-top:6px solid var(--ink)}
+#method > .meta{margin-bottom:12px}
+.part{display:flex;gap:18px;align-items:baseline;padding:14px 0 18px;border-top:2px solid var(--ink)}
+.part:last-child{border-bottom:2px solid var(--ink)}
+.part h2{flex:0 0 208px;margin:0;font:500 12px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.part p{flex:1;min-width:0;max-width:30em;margin:0;font-weight:500;font-size:20px;line-height:1.35;text-wrap:pretty}
+
 footer{margin-top:40px;font:400 13px/1.6 var(--mono)}
 
+@media (max-width:960px){
+  .part h2{flex-basis:150px}
+}
 @media (max-width:640px){
   main{padding:36px 16px 64px}
   .signal{display:block;padding:22px 0}
@@ -61,8 +76,10 @@ footer{margin-top:40px;font:400 13px/1.6 var(--mono)}
   .note{font-size:20px}
   .past summary{flex-wrap:wrap;gap:2px 14px}
   .past .src{flex:1 1 auto}
-  .past .what{flex:1 0 100%;order:3}
+  .past .what{flex:1 0 100%;order:3;text-wrap:pretty}
   .past .more{padding-left:0}
+  .part{display:block}
+  .part h2{margin-bottom:6px}
 }
 @media print{
   .past .more{display:block}
