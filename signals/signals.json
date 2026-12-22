@@ -1,7 +1,35 @@
 {
   "updated": "2026-12-22",
-  "count": 14,
+  "count": 16,
   "signals": [
+    {
+      "id": 8890,
+      "number": "016",
+      "detected": "2026-12-22",
+      "source": "Daily Coffee News",
+      "category": "margen",
+      "title": "Sidóh Cafe Brings Oaxaca Home to Los Angeles",
+      "url": "https://dailycoffeenews.com/2025/11/18/sidoh-cafe-brings-oaxaca-home-to-los-angeles/",
+      "note": "Two brothers with a Los Angeles café roast beans from relatives' and friends' plots in the Sierra Norte of Oaxaca and are starting to pay for them up front. Kin at both ends.",
+      "published": "2025-11-18 00:00:00",
+      "entry_url": "https://www.nicolasbronzina.com/signals/#s016",
+      "origin": "agente",
+      "corrected": null
+    },
+    {
+      "id": 8889,
+      "number": "015",
+      "detected": "2026-12-22",
+      "source": "Yambaru Keizai Shimbun",
+      "category": "margen",
+      "title": "名護で「コーヒーフェス」　沖縄のコーヒー店や焙煎士が一堂に、45店出店",
+      "url": "https://yambaru.keizai.biz/headline/788/",
+      "note": "Coffee shops in Nago, northern Okinawa, host a festival with an open cupping of Okinawan, Hawaiian and Taiwanese coffees. Other islands as the yardstick.",
+      "published": "2026-04-13 00:00:00",
+      "entry_url": "https://www.nicolasbronzina.com/signals/#s015",
+      "origin": "agente",
+      "corrected": null
+    },
     {
       "id": 7400,
       "number": "014",
