@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-21",
-  "count": 13,
+  "updated": "2026-12-22",
+  "count": 14,
   "signals": [
+    {
+      "id": 7400,
+      "number": "014",
+      "detected": "2026-12-22",
+      "source": "TITV News",
+      "category": "margen",
+      "title": "阿里山咖啡評鑑走進部落 品味「最鄒」風味",
+      "url": "https://news.ipcf.org.tw/200385",
+      "note": "Indigenous Tsou growers in Alishan, Taiwan, hold their own coffee evaluation and bring the buyer-judges into their villages. Cupping on home ground.",
+      "published": "2026-04-24 12:43:00",
+      "entry_url": "https://www.nicolasbronzina.com/signals/#s014",
+      "origin": "agente",
+      "corrected": null
+    },
     {
       "id": 4366,
       "number": "013",
@@ -12,7 +26,7 @@
       "url": "https://rooted-magazine.org/2026/04/23/under-the-mango-tree-youth-solidarity-and-the-seeds-of-peasant-agroecology-in-kenya/",
       "note": "Youth of the Kenyan Peasants League in Mariwa, western Kenya, go from homestead to homestead doing farm tasks, needy homes first. Solidarity as farm work.",
       "published": "2026-04-23 00:00:00",
-      "entry_url": "https://www.nicolasbronzina.com/signals/#s013",
+      "entry_url": "https://www.nicolasbronzina.com/signals/old/#s013",
       "origin": "agente",
       "corrected": "2026-12-21"
     },
@@ -26,7 +40,7 @@
       "url": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/",
       "note": "Kichwa farmers of the Wiñak Association in Napo, Ecuador, provide their children with a plot to cultivate from scratch. The next generation, started from scratch.",
       "published": "2026-12-10 00:00:00",
-      "entry_url": "https://www.nicolasbronzina.com/signals/#s012",
+      "entry_url": "https://www.nicolasbronzina.com/signals/old/#s012",
       "origin": "agente",
       "corrected": null
     },
