@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-22",
-  "count": 16,
+  "updated": "2026-12-26",
+  "count": 18,
   "signals": [
+    {
+      "id": 2791,
+      "number": "018",
+      "detected": "2026-12-26",
+      "source": "lavaca",
+      "category": "margen",
+      "title": "Cooperativismo y derechos humanos: Las buscadoras de memoria",
+      "url": "https://lavaca.org/mu219/cooperativismo-y-derechos-humanos-las-buscadoras-de-memoria/",
+      "note": "A mostly female workers' cooperative from Córdoba, Argentina, raked and sieved soil with forensic experts at Loma del Torito. Forensic work in cooperative hands.",
+      "published": "2026-12-15 19:50:00",
+      "entry_url": "https://www.nicolasbronzina.com/signals/#s018",
+      "origin": "agente",
+      "corrected": null
+    },
+    {
+      "id": 2809,
+      "number": "017",
+      "detected": "2026-12-26",
+      "source": "El Grito del Sur",
+      "category": "margen",
+      "title": "En lucha contra el hambre: la olla popular vegana que alimenta a cientos de personas en la Ciudad",
+      "url": "https://elgritodelsur.com.ar/2026/12/en-lucha-contra-el-hambre-la-olla-popular-vegana-que-alimenta-a-cientos-de-personas-en-la-ciudad/",
+      "note": "Amigues por las Calles, a self-managed vegan group in Balvanera, Buenos Aires, hands out meals to people living on the street. A soup kitchen on vegan terms.",
+      "published": "2026-12-18 13:35:42",
+      "entry_url": "https://www.nicolasbronzina.com/signals/#s017",
+      "origin": "agente",
+      "corrected": null
+    },
     {
       "id": 8890,
       "number": "016",
@@ -12,7 +40,7 @@
       "url": "https://dailycoffeenews.com/2025/11/18/sidoh-cafe-brings-oaxaca-home-to-los-angeles/",
       "note": "Two brothers with a Los Angeles café roast beans from relatives' and friends' plots in the Sierra Norte of Oaxaca and are starting to pay for them up front. Kin at both ends.",
       "published": "2025-11-18 00:00:00",
-      "entry_url": "https://www.nicolasbronzina.com/signals/#s016",
+      "entry_url": "https://www.nicolasbronzina.com/signals/old/#s016",
       "origin": "agente",
       "corrected": null
     },
@@ -26,7 +54,7 @@
       "url": "https://yambaru.keizai.biz/headline/788/",
       "note": "Coffee shops in Nago, northern Okinawa, host a festival with an open cupping of Okinawan, Hawaiian and Taiwanese coffees. Other islands as the yardstick.",
       "published": "2026-04-13 00:00:00",
-      "entry_url": "https://www.nicolasbronzina.com/signals/#s015",
+      "entry_url": "https://www.nicolasbronzina.com/signals/old/#s015",
       "origin": "agente",
       "corrected": null
     },
@@ -40,7 +68,7 @@
       "url": "https://news.ipcf.org.tw/200385",
       "note": "Indigenous Tsou growers in Alishan, Taiwan, hold their own coffee evaluation and bring the buyer-judges into their villages. Cupping on home ground.",
       "published": "2026-04-24 12:43:00",
-      "entry_url": "https://www.nicolasbronzina.com/signals/#s014",
+      "entry_url": "https://www.nicolasbronzina.com/signals/old/#s014",
       "origin": "agente",
       "corrected": null
     },
